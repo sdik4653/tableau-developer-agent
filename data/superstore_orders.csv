@@ -1,0 +1,241 @@
+Row ID,Order ID,Order Date,Customer ID,Segment,Region,State,Postal Code,Category,Sub-Category,Sales,Quantity,Discount,Profit,Notes,Legacy_System
+1,CA-2026-1000,2025-01-04,CG-101,Corporate,East,NJ,07030,Furniture,Chairs,104.0,2,0.0,27.04,,ERP_V1
+2,CA-2026-1001,2025-01-07,CG-102,Home Office,Central,IL,60601,Office Supplies,Binders,196.65,3,0.1,33.43,,ERP_V1
+3,CA-2026-1001,2025-01-10,CG-103,Consumer,South,GA,30301,Technology,Accessories,309.6,4,0.2,37.15,,ERP_V1
+4,CA-2026-1002,2025-01-13,CG-104,Corporate,West,CA,02115,Furniture,Tables,437.75,5,0.3,-30.64,Priority,ERP_V1
+5,CA-2026-1002,2025-01-16,CG-105,Home Office,East,NJ,07030,Office Supplies,Paper,720.0,6,0.0,187.2,,ERP_V1
+6,CA-2026-1003,2025-01-19,CG-106,Consumer,Central,IL,60601,Technology,Machines,959.0,7,0.0,287.7,,ERP_V1
+7,CA-2026-1003,2025-01-22,CG-107,Corporate,South,GA,30301,Furniture,Bookcases,146.3,1,0.1,24.87,,ERP_V1
+8,CA-2026-1004,2025-01-25,CG-108,Home Office,West,CA,02115,Office Supplies,Storage,307.8,2,0.2,24.62,Priority,ERP_V1
+9,CA-2026-1004,2025-01-28,CG-109,Consumer,East,NJ,07030,Technology,Phones,479.4,3,0.3,14.38,,ERP_V1
+10,CA-2026-1005,2025-01-31,CG-110,Corporate,Central,IL,60601,Furniture,Chairs,820.0,4,0.0,213.2,,ERP_V1
+11,CA-2026-1005,2025-02-03,CG-111,Home Office,South,GA,30301,Office Supplies,Binders,1110.0,5,0.0,288.6,,ERP_V1
+12,CA-2026-1006,2025-02-06,CG-112,Consumer,West,CA,02115,Technology,Accessories,1362.3,6,0.1,286.08,Priority,ERP_V1
+13,CA-2026-1006,2025-02-09,CG-113,Corporate,East,NJ,07030,Furniture,Tables,1612.8,7,0.2,32.26,,ERP_V1
+14,CA-2026-1007,2025-02-12,CG-114,Home Office,Central,IL,60601,Office Supplies,Paper,232.05,1,0.3,-2.32,,ERP_V1
+15,CA-2026-1007,2025-02-15,CG-115,Consumer,South,GA,30301,Technology,Machines,580.0,2,0.0,174.0,,ERP_V1
+16,CA-2026-1008,2025-02-18,CG-116,Corporate,West,CA,02115,Furniture,Bookcases,921.0,3,0.0,239.46,Priority,ERP_V1
+17,CA-2026-1008,2025-02-21,CG-117,Home Office,East,NJ,07030,Office Supplies,Storage,1231.2,4,0.1,209.3,,ERP_V1
+18,CA-2026-1009,2025-02-24,CG-118,Consumer,Central,IL,60601,Technology,Phones,1534.5,5,0.2,184.14,,ERP_V1
+19,CA-2026-1009,2025-02-27,CG-119,Corporate,South,GA,30301,Furniture,Chairs,1825.8,6,0.3,-18.26,,ERP_V1
+20,CA-2026-1010,2025-03-02,CG-120,Home Office,West,CA,02115,Office Supplies,Binders,2625.0,7,0.0,682.5,Priority,ERP_V1
+21,CA-2026-1010,2025-03-05,CG-121,Consumer,East,NJ,07030,Technology,Accessories,392.0,1,0.0,117.6,,ERP_V1
+22,CA-2026-1011,2025-03-08,CG-122,Corporate,Central,IL,60601,Furniture,Tables,777.1,2,0.1,85.48,,ERP_V1
+23,CA-2026-1011,2025-03-11,CG-123,Home Office,South,GA,30301,Office Supplies,Paper,1150.2,3,0.2,92.02,,ERP_V1
+24,CA-2026-1012,2025-03-14,CG-124,Consumer,West,CA,02115,Technology,Machines,1506.2,4,0.3,45.19,Priority,ERP_V1
+25,CA-2026-1012,2025-03-17,CG-125,Corporate,East,NJ,07030,Furniture,Bookcases,2300.0,5,0.0,598.0,,ERP_V1
+26,CA-2026-1013,2025-03-20,CG-126,Home Office,Central,IL,60601,Office Supplies,Storage,2862.0,6,0.0,744.12,,ERP_V1
+27,CA-2026-1013,2025-03-23,CG-127,Consumer,South,GA,30301,Technology,Phones,292.6,7,0.1,61.45,,ERP_V1
+28,CA-2026-1014,2025-03-26,CG-128,Corporate,West,CA,02115,Furniture,Chairs,54.9,1,0.2,4.39,Priority,ERP_V1
+29,CA-2026-1014,2025-03-29,CG-129,Home Office,East,NJ,07030,Office Supplies,Binders,132.6,2,0.3,-1.33,,ERP_V1
+30,CA-2026-1015,2025-04-01,CG-130,Consumer,Central,IL,60601,Technology,Accessories,285.0,3,0.0,85.5,,ERP_V1
+31,CA-2026-1015,2025-04-04,CG-131,Corporate,South,GA,30301,Furniture,Tables,448.0,4,0.0,89.6,,ERP_V1
+32,CA-2026-1016,2025-04-07,CG-132,Home Office,West,CA,02115,Office Supplies,Paper,612.75,5,0.1,104.17,Priority,ERP_V1
+33,CA-2026-1016,2025-04-10,CG-133,Consumer,East,NJ,07030,Technology,Machines,788.4,6,0.2,94.61,,ERP_V1
+34,CA-2026-1017,2025-04-13,CG-134,Corporate,Central,IL,60601,Furniture,Bookcases,969.85,7,0.3,-9.7,,ERP_V1
+35,CA-2026-1017,2025-04-16,CG-135,Home Office,South,GA,30301,Office Supplies,Storage,180.0,1,0.0,46.8,,ERP_V1
+36,CA-2026-1018,2025-04-19,CG-136,Consumer,West,CA,02115,Technology,Phones,394.0,2,0.0,118.2,Priority,ERP_V1
+37,CA-2026-1018,2025-04-22,CG-137,Corporate,East,NJ,07030,Furniture,Chairs,609.9,3,0.1,103.68,,ERP_V1
+38,CA-2026-1019,2025-04-25,CG-138,Home Office,Central,IL,60601,Office Supplies,Binders,831.6,4,0.2,66.53,,ERP_V1
+39,CA-2026-1019,2025-04-28,CG-139,Consumer,South,GA,30301,Technology,Accessories,1054.0,5,0.3,31.62,,ERP_V1
+40,CA-2026-1020,2025-05-01,CG-140,Corporate,West,CA,02115,Furniture,Tables,1590.0,6,0.0,318.0,Priority,ERP_V1
+41,CA-2026-1020,2025-05-04,CG-141,Home Office,East,NJ,07030,Office Supplies,Paper,1974.0,7,0.0,513.24,,ERP_V1
+42,CA-2026-1021,2025-05-07,CG-142,Consumer,Central,IL,60601,Technology,Machines,284.05,1,0.1,59.65,,ERP_V1
+43,CA-2026-1021,2025-05-10,CG-143,Corporate,South,GA,30301,Furniture,Bookcases,568.8,2,0.2,45.5,,ERP_V1
+44,CA-2026-1022,2025-05-13,CG-144,Home Office,West,CA,02115,Office Supplies,Storage,849.15,3,0.3,-8.49,Priority,ERP_V1
+45,CA-2026-1022,2025-05-16,CG-100,Consumer,East,NJ,07030,Technology,Phones,1400.0,4,0.0,420.0,,ERP_V1
+46,CA-2026-1023,2025-05-19,CG-101,Corporate,Central,IL,60601,Furniture,Chairs,1835.0,5,0.0,477.1,,ERP_V1
+47,CA-2026-1023,2025-05-22,CG-102,Home Office,South,GA,30301,Office Supplies,Binders,2188.8,6,0.1,372.1,,ERP_V1
+48,CA-2026-1024,2025-05-25,CG-103,Consumer,West,CA,02115,Technology,Accessories,2526.3,7,0.2,303.16,Priority,ERP_V1
+49,CA-2026-1024,2025-05-28,CG-104,Corporate,East,NJ,07030,Furniture,Tables,355.3,1,0.3,-24.87,,ERP_V1
+50,CA-2026-1025,2025-05-31,CG-105,Home Office,Central,IL,60601,Office Supplies,Paper,870.0,2,0.0,226.2,,ERP_V1
+51,CA-2026-1025,2025-06-03,CG-106,Consumer,South,GA,30301,Technology,Machines,1356.0,3,0.0,406.8,,ERP_V1
+52,CA-2026-1026,2025-06-06,CG-107,Corporate,West,CA,02115,Furniture,Bookcases,1782.2,4,0.1,302.97,Priority,ERP_V1
+53,CA-2026-1026,2025-06-09,CG-108,Home Office,East,NJ,07030,Office Supplies,Storage,162.0,5,0.2,12.96,,ERP_V1
+54,CA-2026-1027,2025-06-12,CG-109,Consumer,Central,IL,60601,Technology,Phones,270.3,6,0.3,8.11,,ERP_V1
+55,CA-2026-1027,2025-06-15,CG-110,Corporate,South,GA,30301,Furniture,Chairs,490.0,7,0.0,127.4,,ERP_V1
+56,CA-2026-1028,2025-06-18,CG-111,Home Office,West,CA,02115,Office Supplies,Binders,87.0,1,0.0,22.62,Priority,ERP_V1
+57,CA-2026-1028,2025-06-21,CG-112,Consumer,East,NJ,07030,Technology,Accessories,197.6,2,0.1,41.5,,ERP_V1
+58,CA-2026-1029,2025-06-24,CG-113,Corporate,Central,IL,60601,Furniture,Tables,326.7,3,0.2,6.53,,ERP_V1
+59,CA-2026-1029,2025-06-27,CG-114,Home Office,South,GA,30301,Office Supplies,Paper,469.2,4,0.3,-4.69,,ERP_V1
+60,CA-2026-1030,2025-06-30,CG-115,Consumer,West,CA,02115,Technology,Machines,775.0,5,0.0,232.5,Priority,ERP_V1
+61,CA-2026-1030,2025-07-03,CG-116,Corporate,East,NJ,07030,Furniture,Bookcases,1032.0,6,0.0,268.32,,ERP_V1
+62,CA-2026-1031,2025-07-06,CG-117,Home Office,Central,IL,60601,Office Supplies,Storage,1256.85,7,0.1,213.66,,ERP_V1
+63,CA-2026-1031,2025-07-09,CG-118,Consumer,South,GA,30301,Technology,Phones,185.4,1,0.2,22.25,,ERP_V1
+64,CA-2026-1032,2025-07-12,CG-119,Corporate,West,CA,02115,Furniture,Chairs,379.1,2,0.3,-3.79,Priority,ERP_V1
+65,CA-2026-1032,2025-07-15,CG-120,Home Office,East,NJ,07030,Office Supplies,Binders,720.0,3,0.0,187.2,,ERP_V1
+66,CA-2026-1033,2025-07-18,CG-121,Consumer,Central,IL,60601,Technology,Accessories,1028.0,4,0.0,308.4,,ERP_V1
+67,CA-2026-1033,2025-07-21,CG-122,Corporate,South,GA,30301,Furniture,Tables,1301.5,5,0.1,143.16,,ERP_V1
+68,CA-2026-1034,2025-07-24,CG-123,Home Office,West,CA,02115,Office Supplies,Paper,1571.4,6,0.2,125.71,Priority,ERP_V1
+69,CA-2026-1034,2025-07-27,CG-124,Consumer,East,NJ,07030,Technology,Machines,1832.6,7,0.3,54.98,,ERP_V1
+70,CA-2026-1035,2025-07-30,CG-125,Corporate,Central,IL,60601,Furniture,Bookcases,325.0,1,0.0,84.5,,ERP_V1
+71,CA-2026-1035,2025-08-02,CG-126,Home Office,South,GA,30301,Office Supplies,Storage,684.0,2,0.0,177.84,,ERP_V1
+72,CA-2026-1036,2025-08-05,CG-127,Consumer,West,CA,02115,Technology,Phones,1023.15,3,0.1,214.86,Priority,ERP_V1
+73,CA-2026-1036,2025-08-08,CG-128,Corporate,East,NJ,07030,Furniture,Chairs,1353.6,4,0.2,108.29,,ERP_V1
+74,CA-2026-1037,2025-08-11,CG-129,Home Office,Central,IL,60601,Office Supplies,Binders,1670.25,5,0.3,-16.7,,ERP_V1
+75,CA-2026-1037,2025-08-14,CG-130,Consumer,South,GA,30301,Technology,Accessories,2460.0,6,0.0,738.0,,ERP_V1
+76,CA-2026-1038,2025-08-17,CG-131,Corporate,West,CA,02115,Furniture,Tables,2989.0,7,0.0,597.8,Priority,ERP_V1
+77,CA-2026-1038,2025-08-20,CG-132,Home Office,East,NJ,07030,Office Supplies,Paper,421.8,1,0.1,71.71,,ERP_V1
+78,CA-2026-1039,2025-08-23,CG-133,Consumer,Central,IL,60601,Technology,Machines,829.8,2,0.2,99.58,,ERP_V1
+79,CA-2026-1039,2025-08-26,CG-134,Corporate,South,GA,30301,Furniture,Bookcases,1218.9,3,0.3,-12.19,,ERP_V1
+80,CA-2026-1040,2025-08-29,CG-135,Home Office,West,CA,02115,Office Supplies,Storage,180.0,4,0.0,46.8,Priority,ERP_V1
+81,CA-2026-1040,2025-09-01,CG-136,Consumer,East,NJ,07030,Technology,Phones,310.0,5,0.0,93.0,,ERP_V1
+82,CA-2026-1041,2025-09-04,CG-137,Corporate,Central,IL,60601,Furniture,Chairs,450.3,6,0.1,76.55,,ERP_V1
+83,CA-2026-1041,2025-09-07,CG-138,Home Office,South,GA,30301,Office Supplies,Binders,604.8,7,0.2,48.38,,ERP_V1
+84,CA-2026-1042,2025-09-10,CG-139,Consumer,West,CA,02115,Technology,Accessories,96.05,1,0.3,2.88,Priority,ERP_V1
+85,CA-2026-1042,2025-09-13,CG-140,Corporate,East,NJ,07030,Furniture,Tables,260.0,2,0.0,52.0,,ERP_V1
+86,CA-2026-1043,2025-09-16,CG-141,Home Office,Central,IL,60601,Office Supplies,Paper,441.0,3,0.0,114.66,,ERP_V1
+87,CA-2026-1043,2025-09-19,CG-142,Consumer,South,GA,30301,Technology,Machines,623.2,4,0.1,130.87,,ERP_V1
+88,CA-2026-1044,2025-09-22,CG-143,Corporate,West,CA,02115,Furniture,Bookcases,814.5,5,0.2,65.16,Priority,ERP_V1
+89,CA-2026-1044,2025-09-25,CG-144,Home Office,East,NJ,07030,Office Supplies,Storage,1009.8,6,0.3,-10.1,,ERP_V1
+90,CA-2026-1045,2025-09-28,CG-100,Consumer,Central,IL,60601,Technology,Phones,1505.0,7,0.0,451.5,,ERP_V1
+91,CA-2026-1045,2025-10-01,CG-101,Corporate,South,GA,30301,Furniture,Chairs,232.0,1,0.0,60.32,,ERP_V1
+92,CA-2026-1046,2025-10-04,CG-102,Home Office,West,CA,02115,Office Supplies,Binders,473.1,2,0.1,80.43,Priority,ERP_V1
+93,CA-2026-1046,2025-10-07,CG-103,Consumer,East,NJ,07030,Technology,Accessories,718.2,3,0.2,86.18,,ERP_V1
+94,CA-2026-1047,2025-10-10,CG-104,Corporate,Central,IL,60601,Furniture,Tables,962.2,4,0.3,-67.35,,ERP_V1
+95,CA-2026-1047,2025-10-13,CG-105,Home Office,South,GA,30301,Office Supplies,Paper,1500.0,5,0.0,390.0,,ERP_V1
+96,CA-2026-1048,2025-10-16,CG-106,Consumer,West,CA,02115,Technology,Machines,1902.0,6,0.0,570.6,Priority,ERP_V1
+97,CA-2026-1048,2025-10-19,CG-107,Corporate,East,NJ,07030,Furniture,Bookcases,2221.1,7,0.1,377.59,,ERP_V1
+98,CA-2026-1049,2025-10-22,CG-108,Home Office,Central,IL,60601,Office Supplies,Storage,315.9,1,0.2,25.27,,ERP_V1
+99,CA-2026-1049,2025-10-25,CG-109,Consumer,South,GA,30301,Technology,Phones,625.6,2,0.3,18.77,,ERP_V1
+100,CA-2026-1050,2025-10-28,CG-110,Corporate,West,CA,02115,Furniture,Chairs,1155.0,3,0.0,300.3,Priority,ERP_V1
+101,CA-2026-1050,2025-10-31,CG-111,Home Office,East,NJ,07030,Office Supplies,Binders,1608.0,4,0.0,418.08,,ERP_V1
+102,CA-2026-1051,2025-11-03,CG-112,Consumer,Central,IL,60601,Technology,Accessories,1990.25,5,0.1,417.95,,ERP_V1
+103,CA-2026-1051,2025-11-06,CG-113,Corporate,South,GA,30301,Furniture,Tables,2354.4,6,0.2,47.09,,ERP_V1
+104,CA-2026-1052,2025-11-09,CG-114,Home Office,West,CA,02115,Office Supplies,Paper,2695.35,7,0.3,-26.95,Priority,ERP_V1
+105,CA-2026-1052,2025-11-12,CG-115,Consumer,East,NJ,07030,Technology,Machines,470.0,1,0.0,141.0,,ERP_V1
+106,CA-2026-1053,2025-11-15,CG-116,Corporate,Central,IL,60601,Furniture,Bookcases,74.0,2,0.0,19.24,,ERP_V1
+107,CA-2026-1053,2025-11-18,CG-117,Home Office,South,GA,30301,Office Supplies,Storage,153.9,3,0.1,26.16,,ERP_V1
+108,CA-2026-1054,2025-11-21,CG-118,Consumer,West,CA,02115,Technology,Phones,255.6,4,0.2,30.67,Priority,ERP_V1
+109,CA-2026-1054,2025-11-24,CG-119,Corporate,East,NJ,07030,Furniture,Chairs,374.0,5,0.3,-3.74,,ERP_V1
+110,CA-2026-1055,2025-11-27,CG-120,Home Office,Central,IL,60601,Office Supplies,Binders,630.0,6,0.0,163.8,,ERP_V1
+111,CA-2026-1055,2025-11-30,CG-121,Consumer,South,GA,30301,Technology,Accessories,854.0,7,0.0,256.2,,ERP_V1
+112,CA-2026-1056,2025-12-03,CG-122,Corporate,West,CA,02115,Furniture,Tables,132.05,1,0.1,14.53,Priority,ERP_V1
+113,CA-2026-1056,2025-12-06,CG-123,Home Office,East,NJ,07030,Office Supplies,Paper,280.8,2,0.2,22.46,,ERP_V1
+114,CA-2026-1057,2025-12-09,CG-124,Consumer,Central,IL,60601,Technology,Machines,441.15,3,0.3,13.23,,ERP_V1
+115,CA-2026-1057,2025-12-12,CG-125,Corporate,South,GA,30301,Furniture,Bookcases,760.0,4,0.0,197.6,,ERP_V1
+116,CA-2026-1058,2025-12-15,CG-126,Home Office,West,CA,02115,Office Supplies,Storage,1035.0,5,0.0,269.1,Priority,ERP_V1
+117,CA-2026-1058,2025-12-18,CG-127,Consumer,East,NJ,07030,Technology,Phones,1276.8,6,0.1,268.13,,ERP_V1
+118,CA-2026-1059,2025-12-21,CG-128,Corporate,Central,IL,60601,Furniture,Chairs,1518.3,7,0.2,121.46,,ERP_V1
+119,CA-2026-1059,2025-12-24,CG-129,Home Office,South,GA,30301,Office Supplies,Binders,219.3,1,0.3,-2.19,,ERP_V1
+120,CA-2026-1060,2025-12-27,CG-130,Consumer,West,CA,02115,Technology,Accessories,550.0,2,0.0,165.0,Priority,ERP_V1
+121,CA-2026-1060,2025-12-30,CG-131,Corporate,East,NJ,07030,Furniture,Tables,876.0,3,0.0,175.2,,ERP_V1
+122,CA-2026-1061,2026-01-02,CG-132,Home Office,Central,IL,60601,Office Supplies,Paper,1174.2,4,0.1,199.61,,ERP_V1
+123,CA-2026-1061,2026-01-05,CG-133,Consumer,South,GA,30301,Technology,Machines,1467.0,5,0.2,176.04,,ERP_V1
+124,CA-2026-1062,2026-01-08,CG-134,Corporate,West,CA,02115,Furniture,Bookcases,1749.3,6,0.3,-17.49,Priority,ERP_V1
+125,CA-2026-1062,2026-01-11,CG-135,Home Office,East,NJ,07030,Office Supplies,Storage,2520.0,7,0.0,655.2,,ERP_V1
+126,CA-2026-1063,2026-01-14,CG-136,Consumer,Central,IL,60601,Technology,Phones,377.0,1,0.0,113.1,,ERP_V1
+127,CA-2026-1063,2026-01-17,CG-137,Corporate,South,GA,30301,Furniture,Chairs,748.6,2,0.1,127.26,,ERP_V1
+128,CA-2026-1064,2026-01-20,CG-138,Home Office,West,CA,02115,Office Supplies,Binders,1109.7,3,0.2,88.78,Priority,ERP_V1
+129,CA-2026-1064,2026-01-23,CG-139,Consumer,East,NJ,07030,Technology,Accessories,1455.2,4,0.3,43.66,,ERP_V1
+130,CA-2026-1065,2026-01-26,CG-140,Corporate,Central,IL,60601,Furniture,Tables,2225.0,5,0.0,445.0,,ERP_V1
+131,CA-2026-1065,2026-01-29,CG-141,Home Office,South,GA,30301,Office Supplies,Paper,2772.0,6,0.0,720.72,,ERP_V1
+132,CA-2026-1066,2026-02-01,CG-142,Consumer,West,CA,02115,Technology,Machines,3185.35,7,0.1,668.92,Priority,ERP_V1
+133,CA-2026-1066,2026-02-04,CG-143,Corporate,East,NJ,07030,Furniture,Bookcases,41.4,1,0.2,3.31,,ERP_V1
+134,CA-2026-1067,2026-02-07,CG-144,Home Office,Central,IL,60601,Office Supplies,Storage,107.1,2,0.3,-1.07,,ERP_V1
+135,CA-2026-1067,2026-02-10,CG-100,Consumer,South,GA,30301,Technology,Phones,240.0,3,0.0,72.0,,ERP_V1
+136,CA-2026-1068,2026-02-13,CG-101,Corporate,West,CA,02115,Furniture,Chairs,388.0,4,0.0,100.88,Priority,ERP_V1
+137,CA-2026-1068,2026-02-16,CG-102,Home Office,East,NJ,07030,Office Supplies,Binders,541.5,5,0.1,92.05,,ERP_V1
+138,CA-2026-1069,2026-02-19,CG-103,Consumer,Central,IL,60601,Technology,Accessories,707.4,6,0.2,84.89,,ERP_V1
+139,CA-2026-1069,2026-02-22,CG-104,Corporate,South,GA,30301,Furniture,Tables,880.6,7,0.3,-61.64,,ERP_V1
+140,CA-2026-1070,2026-02-25,CG-105,Home Office,West,CA,02115,Office Supplies,Paper,165.0,1,0.0,42.9,Priority,ERP_V1
+141,CA-2026-1070,2026-02-28,CG-106,Consumer,East,NJ,07030,Technology,Machines,364.0,2,0.0,109.2,,ERP_V1
+142,CA-2026-1071,2026-03-03,CG-107,Corporate,Central,IL,60601,Furniture,Bookcases,567.15,3,0.1,96.42,,ERP_V1
+143,CA-2026-1071,2026-03-06,CG-108,Home Office,South,GA,30301,Office Supplies,Storage,777.6,4,0.2,62.21,,ERP_V1
+144,CA-2026-1072,2026-03-09,CG-109,Consumer,West,CA,02115,Technology,Phones,990.25,5,0.3,29.71,Priority,ERP_V1
+145,CA-2026-1072,2026-03-12,CG-110,Corporate,East,NJ,07030,Furniture,Chairs,1500.0,6,0.0,390.0,,ERP_V1
+146,CA-2026-1073,2026-03-15,CG-111,Home Office,Central,IL,60601,Office Supplies,Binders,1869.0,7,0.0,485.94,,ERP_V1
+147,CA-2026-1073,2026-03-18,CG-112,Consumer,South,GA,30301,Technology,Accessories,269.8,1,0.1,56.66,,ERP_V1
+148,CA-2026-1074,2026-03-21,CG-113,Corporate,West,CA,02115,Furniture,Tables,541.8,2,0.2,10.84,Priority,ERP_V1
+149,CA-2026-1074,2026-03-24,CG-114,Home Office,East,NJ,07030,Office Supplies,Paper,810.9,3,0.3,-8.11,,ERP_V1
+150,CA-2026-1075,2026-03-27,CG-115,Consumer,Central,IL,60601,Technology,Machines,1340.0,4,0.0,402.0,,ERP_V1
+151,CA-2026-1075,2026-03-30,CG-116,Corporate,South,GA,30301,Furniture,Bookcases,1760.0,5,0.0,457.6,,ERP_V1
+152,CA-2026-1076,2026-04-02,CG-117,Home Office,West,CA,02115,Office Supplies,Storage,2103.3,6,0.1,357.56,Priority,ERP_V1
+153,CA-2026-1076,2026-04-05,CG-118,Consumer,East,NJ,07030,Technology,Phones,2431.8,7,0.2,291.82,,ERP_V1
+154,CA-2026-1077,2026-04-08,CG-119,Corporate,Central,IL,60601,Furniture,Chairs,342.55,1,0.3,-3.43,,ERP_V1
+155,CA-2026-1077,2026-04-11,CG-120,Home Office,South,GA,30301,Office Supplies,Binders,840.0,2,0.0,218.4,,ERP_V1
+156,CA-2026-1078,2026-04-14,CG-121,Consumer,West,CA,02115,Technology,Accessories,1311.0,3,0.0,393.3,Priority,ERP_V1
+157,CA-2026-1078,2026-04-17,CG-122,Corporate,East,NJ,07030,Furniture,Tables,1725.2,4,0.1,189.77,,ERP_V1
+158,CA-2026-1079,2026-04-20,CG-123,Home Office,Central,IL,60601,Office Supplies,Paper,2119.5,5,0.2,169.56,,ERP_V1
+159,CA-2026-1079,2026-04-23,CG-124,Consumer,South,GA,30301,Technology,Machines,193.8,6,0.3,5.81,,ERP_V1
+160,CA-2026-1080,2026-04-26,CG-125,Corporate,West,CA,02115,Furniture,Bookcases,385.0,7,0.0,100.1,Priority,ERP_V1
+161,CA-2026-1080,2026-04-29,CG-126,Home Office,East,NJ,07030,Office Supplies,Storage,72.0,1,0.0,18.72,,ERP_V1
+162,CA-2026-1081,2026-05-02,CG-127,Consumer,Central,IL,60601,Technology,Phones,169.1,2,0.1,35.51,,ERP_V1
+163,CA-2026-1081,2026-05-05,CG-128,Corporate,South,GA,30301,Furniture,Chairs,286.2,3,0.2,22.9,,ERP_V1
+164,CA-2026-1082,2026-05-08,CG-129,Home Office,West,CA,02115,Office Supplies,Binders,418.2,4,0.3,-4.18,Priority,ERP_V1
+165,CA-2026-1082,2026-05-11,CG-130,Consumer,East,NJ,07030,Technology,Accessories,700.0,5,0.0,210.0,,ERP_V1
+166,CA-2026-1083,2026-05-14,CG-131,Corporate,Central,IL,60601,Furniture,Tables,942.0,6,0.0,188.4,,ERP_V1
+167,CA-2026-1083,2026-05-17,CG-132,Home Office,South,GA,30301,Office Supplies,Paper,1157.1,7,0.1,196.71,,ERP_V1
+168,CA-2026-1084,2026-05-20,CG-133,Consumer,West,CA,02115,Technology,Machines,171.9,1,0.2,20.63,Priority,ERP_V1
+169,CA-2026-1084,2026-05-23,CG-134,Corporate,East,NJ,07030,Furniture,Bookcases,353.6,2,0.3,-3.54,,ERP_V1
+170,CA-2026-1085,2026-05-26,CG-135,Home Office,Central,IL,60601,Office Supplies,Storage,675.0,3,0.0,175.5,,ERP_V1
+171,CA-2026-1085,2026-05-29,CG-136,Consumer,South,GA,30301,Technology,Phones,968.0,4,0.0,290.4,,ERP_V1
+172,CA-2026-1086,2026-06-01,CG-137,Corporate,West,CA,02115,Furniture,Chairs,1230.25,5,0.1,209.14,Priority,ERP_V1
+173,CA-2026-1086,2026-06-04,CG-138,Home Office,East,NJ,07030,Office Supplies,Binders,1490.4,6,0.2,119.23,,ERP_V1
+174,CA-2026-1087,2026-06-07,CG-139,Consumer,Central,IL,60601,Technology,Accessories,1743.35,7,0.3,52.3,,ERP_V1
+175,CA-2026-1087,2026-06-10,CG-140,Corporate,South,GA,30301,Furniture,Tables,310.0,1,0.0,62.0,,ERP_V1
+176,CA-2026-1088,2026-06-13,CG-141,Home Office,West,CA,02115,Office Supplies,Paper,654.0,2,0.0,170.04,Priority,ERP_V1
+177,CA-2026-1088,2026-06-16,CG-142,Consumer,East,NJ,07030,Technology,Machines,980.4,3,0.1,205.88,,ERP_V1
+178,CA-2026-1089,2026-06-19,CG-143,Corporate,Central,IL,60601,Furniture,Bookcases,1299.6,4,0.2,103.97,,ERP_V1
+179,CA-2026-1089,2026-06-22,CG-144,Home Office,South,GA,30301,Office Supplies,Storage,1606.5,5,0.3,-16.07,,ERP_V1
+180,CA-2026-1090,2026-06-25,CG-100,Consumer,West,CA,02115,Technology,Phones,2370.0,6,0.0,711.0,Priority,ERP_V1
+181,CA-2026-1090,2026-06-28,CG-101,Corporate,East,NJ,07030,Furniture,Chairs,2884.0,7,0.0,749.84,,ERP_V1
+182,CA-2026-1091,2026-07-01,CG-102,Home Office,Central,IL,60601,Office Supplies,Binders,407.55,1,0.1,69.28,,ERP_V1
+183,CA-2026-1091,2026-07-04,CG-103,Consumer,South,GA,30301,Technology,Accessories,802.8,2,0.2,96.34,,ERP_V1
+184,CA-2026-1092,2026-07-07,CG-104,Corporate,West,CA,02115,Furniture,Tables,1180.65,3,0.3,-82.65,Priority,ERP_V1
+185,CA-2026-1092,2026-07-10,CG-105,Home Office,East,NJ,07030,Office Supplies,Paper,1920.0,4,0.0,499.2,,ERP_V1
+186,CA-2026-1093,2026-07-13,CG-106,Consumer,Central,IL,60601,Technology,Machines,235.0,5,0.0,70.5,,ERP_V1
+187,CA-2026-1093,2026-07-16,CG-107,Corporate,South,GA,30301,Furniture,Bookcases,364.8,6,0.1,62.02,,ERP_V1
+188,CA-2026-1094,2026-07-19,CG-108,Home Office,West,CA,02115,Office Supplies,Storage,510.3,7,0.2,40.82,Priority,ERP_V1
+189,CA-2026-1094,2026-07-22,CG-109,Consumer,East,NJ,07030,Technology,Phones,83.3,1,0.3,2.5,,ERP_V1
+190,CA-2026-1095,2026-07-25,CG-110,Corporate,Central,IL,60601,Furniture,Chairs,230.0,2,0.0,59.8,,ERP_V1
+191,CA-2026-1095,2026-07-28,CG-111,Home Office,South,GA,30301,Office Supplies,Binders,396.0,3,0.0,102.96,,ERP_V1
+192,CA-2026-1096,2026-07-31,CG-112,Consumer,West,CA,02115,Technology,Accessories,566.2,4,0.1,118.9,Priority,ERP_V1
+193,CA-2026-1096,2026-08-03,CG-113,Corporate,East,NJ,07030,Furniture,Tables,747.0,5,0.2,14.94,,ERP_V1
+194,CA-2026-1097,2026-08-06,CG-114,Home Office,Central,IL,60601,Office Supplies,Paper,933.3,6,0.3,-9.33,,ERP_V1
+195,CA-2026-1097,2026-08-09,CG-115,Consumer,South,GA,30301,Technology,Machines,1400.0,7,0.0,420.0,,ERP_V1
+196,CA-2026-1098,2026-08-12,CG-116,Corporate,West,CA,02115,Furniture,Bookcases,217.0,1,0.0,56.42,Priority,ERP_V1
+197,CA-2026-1098,2026-08-15,CG-117,Home Office,East,NJ,07030,Office Supplies,Storage,444.6,2,0.1,75.58,,ERP_V1
+198,CA-2026-1099,2026-08-18,CG-118,Consumer,Central,IL,60601,Technology,Phones,677.7,3,0.2,81.32,,ERP_V1
+199,CA-2026-1099,2026-08-21,CG-119,Corporate,South,GA,30301,Furniture,Chairs,911.2,4,0.3,-9.11,,ERP_V1
+200,CA-2026-1100,2026-08-24,CG-120,Home Office,West,CA,02115,Office Supplies,Binders,1425.0,5,0.0,370.5,Priority,ERP_V1
+201,CA-2026-1100,2026-08-27,CG-121,Consumer,East,NJ,07030,Technology,Accessories,1812.0,6,0.0,543.6,,ERP_V1
+202,CA-2026-1101,2026-08-30,CG-122,Corporate,Central,IL,60601,Furniture,Tables,2121.35,7,0.1,233.35,,ERP_V1
+203,CA-2026-1101,2026-09-02,CG-123,Home Office,South,GA,30301,Office Supplies,Paper,302.4,1,0.2,24.19,,ERP_V1
+204,CA-2026-1102,2026-09-05,CG-124,Consumer,West,CA,02115,Technology,Machines,600.1,2,0.3,18.0,Priority,ERP_V1
+205,CA-2026-1102,2026-09-08,CG-125,Corporate,East,NJ,07030,Furniture,Bookcases,1110.0,3,0.0,288.6,,ERP_V1
+206,CA-2026-1103,2026-09-11,CG-126,Home Office,Central,IL,60601,Office Supplies,Storage,1548.0,4,0.0,402.48,,ERP_V1
+207,CA-2026-1103,2026-09-14,CG-127,Consumer,South,GA,30301,Technology,Phones,1919.0,5,0.1,402.99,,ERP_V1
+208,CA-2026-1104,2026-09-17,CG-128,Corporate,West,CA,02115,Furniture,Chairs,2273.4,6,0.2,181.87,Priority,ERP_V1
+209,CA-2026-1104,2026-09-20,CG-129,Home Office,East,NJ,07030,Office Supplies,Binders,2606.1,7,0.3,-26.06,,ERP_V1
+210,CA-2026-1105,2026-09-23,CG-130,Consumer,Central,IL,60601,Technology,Accessories,455.0,1,0.0,136.5,,ERP_V1
+211,CA-2026-1105,2026-09-26,CG-131,Corporate,South,GA,30301,Furniture,Tables,944.0,2,0.0,188.8,,ERP_V1
+212,CA-2026-1106,2026-09-29,CG-132,Home Office,West,CA,02115,Office Supplies,Paper,111.15,3,0.1,18.9,Priority,ERP_V1
+213,CA-2026-1106,2026-10-02,CG-133,Consumer,East,NJ,07030,Technology,Machines,201.6,4,0.2,24.19,,ERP_V1
+214,CA-2026-1107,2026-10-05,CG-134,Corporate,Central,IL,60601,Furniture,Bookcases,310.25,5,0.3,-3.1,,ERP_V1
+215,CA-2026-1107,2026-10-08,CG-135,Home Office,South,GA,30301,Office Supplies,Storage,540.0,6,0.0,140.4,,ERP_V1
+216,CA-2026-1108,2026-10-11,CG-136,Consumer,West,CA,02115,Technology,Phones,749.0,7,0.0,224.7,Priority,ERP_V1
+217,CA-2026-1108,2026-10-14,CG-137,Corporate,East,NJ,07030,Furniture,Chairs,117.8,1,0.1,20.03,,ERP_V1
+218,CA-2026-1109,2026-10-17,CG-138,Home Office,Central,IL,60601,Office Supplies,Binders,253.8,2,0.2,20.3,,ERP_V1
+219,CA-2026-1109,2026-10-20,CG-139,Consumer,South,GA,30301,Technology,Accessories,402.9,3,0.3,12.09,,ERP_V1
+220,CA-2026-1110,2026-10-23,CG-140,Corporate,West,CA,02115,Furniture,Tables,700.0,4,0.0,140.0,Priority,ERP_V1
+221,CA-2026-1110,2026-10-26,CG-141,Home Office,East,NJ,07030,Office Supplies,Paper,960.0,5,0.0,249.6,,ERP_V1
+222,CA-2026-1111,2026-10-29,CG-142,Consumer,Central,IL,60601,Technology,Machines,1191.3,6,0.1,250.17,,ERP_V1
+223,CA-2026-1111,2026-11-01,CG-143,Corporate,South,GA,30301,Furniture,Bookcases,1423.8,7,0.2,113.9,,ERP_V1
+224,CA-2026-1112,2026-11-04,CG-144,Home Office,West,CA,02115,Office Supplies,Storage,206.55,1,0.3,-2.07,Priority,ERP_V1
+225,CA-2026-1112,2026-11-07,CG-100,Consumer,East,NJ,07030,Technology,Phones,520.0,2,0.0,156.0,,ERP_V1
+226,CA-2026-1113,2026-11-10,CG-101,Corporate,Central,IL,60601,Furniture,Chairs,831.0,3,0.0,216.06,,ERP_V1
+227,CA-2026-1113,2026-11-13,CG-102,Home Office,South,GA,30301,Office Supplies,Binders,1117.2,4,0.1,189.92,,ERP_V1
+228,CA-2026-1114,2026-11-16,CG-103,Consumer,West,CA,02115,Technology,Accessories,1399.5,5,0.2,167.94,Priority,ERP_V1
+229,CA-2026-1114,2026-11-19,CG-104,Corporate,East,NJ,07030,Furniture,Tables,1672.8,6,0.3,-117.1,,ERP_V1
+230,CA-2026-1115,2026-11-22,CG-105,Home Office,Central,IL,60601,Office Supplies,Paper,2415.0,7,0.0,627.9,,ERP_V1
+231,CA-2026-1115,2026-11-25,CG-106,Consumer,South,GA,30301,Technology,Machines,362.0,1,0.0,108.6,,ERP_V1
+232,CA-2026-1116,2026-11-28,CG-107,Corporate,West,CA,02115,Furniture,Bookcases,720.1,2,0.1,122.42,Priority,ERP_V1
+233,CA-2026-1116,2026-12-01,CG-108,Home Office,East,NJ,07030,Office Supplies,Storage,1069.2,3,0.2,85.54,,ERP_V1
+234,CA-2026-1117,2026-12-04,CG-109,Consumer,Central,IL,60601,Technology,Phones,1404.2,4,0.3,42.13,,ERP_V1
+235,CA-2026-1117,2026-12-07,CG-110,Corporate,South,GA,30301,Furniture,Chairs,2150.0,5,0.0,559.0,,ERP_V1
+236,CA-2026-1118,2026-12-10,CG-111,Home Office,West,CA,02115,Office Supplies,Binders,2682.0,6,0.0,697.32,Priority,ERP_V1
+237,CA-2026-1118,2026-12-13,CG-112,Consumer,East,NJ,07030,Technology,Accessories,3085.6,7,0.1,647.98,,ERP_V1
+238,CA-2026-1119,2026-12-16,CG-113,Corporate,Central,IL,60601,Furniture,Tables,432.9,1,0.2,8.66,,ERP_V1
+239,CA-2026-1119,2026-12-19,CG-114,Home Office,South,GA,30301,Office Supplies,Paper,81.6,2,0.3,-0.82,,ERP_V1
+240,CA-2026-1120,2025-01-01,CG-115,Consumer,West,CA,02115,Technology,Machines,195.0,3,0.0,58.5,Priority,ERP_V1

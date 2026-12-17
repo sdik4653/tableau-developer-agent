@@ -1,0 +1,35 @@
+name: Validate Tableau Developer Agent
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Check frontmatter, Python syntax, and Copilot/Antigravity skill parity
+        run: python3 install.py --check
+
+      - name: Smoke-test workbook inspector, data profiler, linter, auditor, and toolkit
+        run: |
+          python3 .github/skills/tableau-workbook-inspector/scripts/inspect_workbook.py workbooks/Superstore_Sales.twbx --section overview
+          python3 .github/skills/tableau-data-performance/scripts/profile_data.py data/superstore_orders.csv --workbook workbooks/Superstore_Sales.twbx >/dev/null
+          python3 .github/skills/tableau-calculations/scripts/lint_calc.py --workbook workbooks/Superstore_Sales.twbx --all
+          python3 .github/skills/tableau-data-performance/scripts/audit_performance.py workbooks/Superstore_Sales.twbx >/dev/null
+          python3 .github/skills/tableau-dev-toolkit/scripts/edit_workbook.py workbooks/Superstore_Sales.twbx --dry-run add-calc --name "CI Test Calc" --formula "SUM([Sales]) / COUNTD([Order ID])"
+          python3 .github/skills/tableau-dev-toolkit/scripts/data_dictionary.py workbooks/Superstore_Sales.twbx --stdout >/dev/null
+
+      - name: Test cross-project installer into clean directory
+        run: |
+          python3 install.py --project /tmp/test-tableau-project --target all
+          test -f /tmp/test-tableau-project/.github/agents/tableau-developer.agent.md
+          test -f /tmp/test-tableau-project/.github/skills/tableau-workbook-inspector/SKILL.md
+          test -f /tmp/test-tableau-project/.vscode/settings.json

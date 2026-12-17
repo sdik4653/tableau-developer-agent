@@ -1,0 +1,5 @@
+backups/
+*.hyper
+__pycache__/
+.DS_Store
+*.tmp

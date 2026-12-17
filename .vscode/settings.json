@@ -1,0 +1,8 @@
+{
+  "chat.useAgentSkills": true,
+  "chat.useAgentsMdFile": true,
+  "files.associations": {
+    "*.twb": "xml",
+    "*.tps": "xml"
+  }
+}

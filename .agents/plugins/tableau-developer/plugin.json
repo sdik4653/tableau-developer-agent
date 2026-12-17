@@ -1,0 +1,13 @@
+{
+  "name": "tableau-developer",
+  "displayName": "Tableau Developer",
+  "version": "1.0.0",
+  "description": "Interactive Tableau co-developer: inspects .twb/.twbx workbooks to report dashboard status, builds charts and calculations (LOD, table calcs, parameters), reviews dashboard design and usability, profiles data and finds performance optimizations, and makes safe, backed-up workbook edits.",
+  "author": "Sachith Rukshan",
+  "repository": "https://github.com/sdik4653/tableau-developer-agent",
+  "suggestedPrompts": [
+    "Inspect my workbook in workbooks/ and tell me the current status of the dashboard",
+    "Write a YoY growth % calculation and show me how to build a KPI BAN row",
+    "Review this dashboard screenshot for design, usability and performance improvements"
+  ]
+}
